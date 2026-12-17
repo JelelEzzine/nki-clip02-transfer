@@ -1,0 +1,9 @@
+﻿Clip 02 transfer report - 2026-12-17
+File: C:\NKI\05_MEDIA\YouTube\clip02_peace_design\clip02_captioned_en_small.mp4
+Size: 3,244,988 bytes (3.09 MiB / 3.24 MB) - within 3.0-3.5 MB and under the 3.8 MB limit
+Duration: 46.32 s
+Resolution: 1280x720, H.264 yuv420p, faststart, two-pass ~485 kbps video; AAC 64 kbps audio
+Captions: burned-in, checked on a frame at 20 s, readable
+Cloud copy: public repo JelelEzzine/nki-clip02-transfer, branch main, file clip02_captioned_en_small.mp4
+Other options available: the Google Drive connector in Claude (can create the file in Drive and share a link), Chrome with a signed-in Google account, or installing Google Drive for desktop or GitHub CLI (gh auth login).
+
